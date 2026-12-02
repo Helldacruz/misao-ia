@@ -6,15 +6,18 @@ const textoResultado = document.querySelector(".texto-resultado");
 const perguntas = [
   {
     enunciado:
-      "ESCREVA SEU ENUNCIADO AQUI",
+      1. O que mais chama sua atenção em um carro esportivo?
+
     alternativas: [
       {
-        texto: "ESCREVA A ALTERNATIVA A AQUI",
-        afirmacoes: ""
+        texto: "A) Potência, aceleração e desempenho.
+",
+        afirmacoes: ""Você é apaixonado por potência e desempenho, valorizando carros que oferecem aceleração forte, velocidade e emoção ao dirigir.""
       },
             {
-        texto: "ESCREVA  A ALTERNATIVA B AQUI",
-        afirmacoes: ""
+        texto: "B) Visual, estilo e presença do carro.
+",
+        afirmacoes: ""Você valoriza o visual e a identidade dos carros, apreciando designs marcantes, personalização e um estilo que chama a atenção.""
       }
       
     ],
@@ -22,15 +25,17 @@ const perguntas = [
 
    {
     enunciado:
-      "ESCREVA SEU ENUNCIADO AQUI",
+      "2. Qual experiência ao volante você prefere?
+",
     alternativas: [
       {
-        texto: "ESCREVA A ALTERNATIVA A AQUI",
-        afirmacoes: ""
+        texto: "A — Alta velocidade e aceleração em linha reta"
+",
+        afirmacoes: ""Você gosta da sensação de velocidade e aceleração, buscando experiências que destacam a força e o desempenho do veículo.""
       },
             {
-        texto: "ESCREVA  A ALTERNATIVA B AQUI",
-        afirmacoes: ""
+        texto: "B — Controle, curvas e derrapagens controladas:",
+        afirmacoes: ""Você aprecia a técnica de condução, valorizando o controle do veículo, a precisão nas curvas e a habilidade ao volante.""
       }
       
     ],
@@ -38,15 +43,18 @@ const perguntas = [
 
    {
     enunciado:
-      "ESCREVA SEU ENUNCIADO AQUI",
+      "3. Que tipo de preparação você faria no seu carro?
+",
     alternativas: [
       {
-        texto: "ESCREVA A ALTERNATIVA A AQUI",
-        afirmacoes: ""
+        texto: "- A — Motor, potência e desempenho:",
+        afirmacoes: ""Você investiria em melhorias mecânicas para aumentar a potência, otimizar o motor e alcançar um desempenho superior.""
       },
             {
-        texto: "ESCREVA  A ALTERNATIVA B AQUI",
-        afirmacoes: ""
+        texto: "B — Suspensão, pneus, diferencial e controle:",
+        afirmacoes: ""Você priorizaria melhorias na dinâmica do veículo, buscando equilíbrio, estabilidade e controle para uma condução esportiva e prática de drift em ambiente apropriado."
+
+"
       }
       
     ],
