@@ -6,36 +6,36 @@ const textoResultado = document.querySelector(".texto-resultado");
 const perguntas = [
   {
     enunciado:
-      1. O que mais chama sua atenção em um carro esportivo?
+       "O que mais chama sua atenção em um carro esportivo?",
 
-    alternativas: [
+    alternativas: 
       {
-        texto: "A) Potência, aceleração e desempenho.
-",
-        afirmacoes: ""Você é apaixonado por potência e desempenho, valorizando carros que oferecem aceleração forte, velocidade e emoção ao dirigir.""
-      },
-            {
-        texto: "B) Visual, estilo e presença do carro.
-",
-        afirmacoes: ""Você valoriza o visual e a identidade dos carros, apreciando designs marcantes, personalização e um estilo que chama a atenção.""
-      }
-      
-    ],
-  },
+        texto: "A) Potência, aceleração e desempenho.",
 
-   {
+        afirmacoes: "Você é apaixonado por potência e desempenho, valorizando carros que oferecem aceleração forte, velocidade e emoção ao dirigir."
+      }
+            {
+        texto: "B) Visual, estilo e presença do carro.",
+
+        afirmacoes: "Você valoriza o visual e a identidade dos carros, apreciando designs marcantes, personalização e um estilo que chama a atenção.",
+      }
+    
+    }
+ 
+
+   
     enunciado:
-      "2. Qual experiência ao volante você prefere?
-",
-    alternativas: [
+      "2. Qual experiência ao volante você prefere?",
+
+   
       {
         texto: "A — Alta velocidade e aceleração em linha reta"
-",
-        afirmacoes: ""Você gosta da sensação de velocidade e aceleração, buscando experiências que destacam a força e o desempenho do veículo.""
+
+        afirmacoes: "Você gosta da sensação de velocidade e aceleração, buscando experiências que destacam a força e o desempenho do veículo."
       },
             {
         texto: "B — Controle, curvas e derrapagens controladas:",
-        afirmacoes: ""Você aprecia a técnica de condução, valorizando o controle do veículo, a precisão nas curvas e a habilidade ao volante.""
+        afirmacoes: "Você aprecia a técnica de condução, valorizando o controle do veículo, a precisão nas curvas e a habilidade ao volante."
       }
       
     ],
@@ -43,27 +43,24 @@ const perguntas = [
 
    {
     enunciado:
-      "3. Que tipo de preparação você faria no seu carro?
-",
-    alternativas: [
+      "3. Que tipo de preparação você faria no seu carro?"
+
+    alternativas: ["Alternativa A", "Alternativa B"],
       {
         texto: "- A — Motor, potência e desempenho:",
-        afirmacoes: ""Você investiria em melhorias mecânicas para aumentar a potência, otimizar o motor e alcançar um desempenho superior.""
+        afirmacoes: "Você investiria em melhorias mecânicas para aumentar a potência, otimizar o motor e alcançar um desempenho superior."
       },
             {
         texto: "B — Suspensão, pneus, diferencial e controle:",
-        afirmacoes: ""Você priorizaria melhorias na dinâmica do veículo, buscando equilíbrio, estabilidade e controle para uma condução esportiva e prática de drift em ambiente apropriado."
-
-"
+        afirmacoes: "Você priorizaria melhorias na dinâmica do veículo, buscando equilíbrio, estabilidade e controle para uma condução esportiva e prática de drift em ambiente apropriado."
       }
-      
-    ],
-  },
+
+  }
 
   {
     enunciado:
       "ESCREVA SEU ENUNCIADO AQUI",
-    alternativas: [
+    alternativas: ["Alternativa A", "Alternativa B"],
       {
         texto: "ESCREVA A ALTERNATIVA A AQUI",
         afirmacoes: ""
@@ -73,13 +70,13 @@ const perguntas = [
         afirmacoes: ""
       }
       
-    ],
-  },
+    ]
+  }
 
     {
     enunciado:
       "ESCREVA SEU ENUNCIADO AQUI",
-    alternativas: [
+    alternativas: ["Alternativa A", "Alternativa B"],
       {
         texto: "ESCREVA A ALTERNATIVA A AQUI",
         afirmacoes: ""
@@ -89,8 +86,8 @@ const perguntas = [
         afirmacoes: ""
       }
       
-    ],
-  },
+    ]
+  }
 
 ];
 
